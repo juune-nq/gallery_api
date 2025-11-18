@@ -1,0 +1,30 @@
+.home_hero {
+  padding: 84px 20px;
+  background: linear-gradient(180deg, #f7fbff 0%, #ffffff 100%);
+  min-height: 68vh;
+  display: flex;
+  align-items: center;
+}
+.home_container {
+  max-width: 980px;
+  margin: 0 auto;
+}
+.hero_title {
+  font-size: 2.3rem;
+  margin: 0 0 12px;
+  color: #08142a;
+}
+.hero_sub {
+  color: #4b5563;
+  margin-bottom: 20px;
+  font-size: 1.05rem;
+}
+.btn {
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-right: 10px;
+}
+.btn.primary { background: #0b64ff; color: #fff; }
+.btn.ghost { background: transparent; color: #0b64ff; border: 1px solid #0b64ff; }
